@@ -29,77 +29,24 @@
             </section>
 
             <section id="projects" class="project-section reveal-on-scroll">
-                <!-- Highlighted Flagship Project: Trevalart.com -->
-                <div class="highlighted-project reveal-on-scroll">
-                    <div class="highlight-badge-bar">
-                        <span class="badge-flagship">★ Flagship Production Platform</span>
-                        <span class="badge-live"><span class="live-dot"></span> Live at Trevalart.com</span>
-                    </div>
-
-                    <div class="highlight-header">
-                        <h2>Trevalart.com &mdash; Fine Art &amp; Geometric Portfolio Showcase</h2>
-                        <p class="highlight-lead">A high-performance digital exhibition platform and custom art showcase engineered to deliver high-resolution geometric artwork, interactive lightboxes, and inquiry dispatch with zero bloat.</p>
-                    </div>
-
-                    <div class="project-actions highlight-actions">
-                        <a href="https://trevalart.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-highlight">
-                            Visit Trevalart.com &rarr;
+                <!-- Interactive Python Programme Catalogue: PyVault -->
+                <div class="highlighted-project reveal-on-scroll" id="pyvault">
+                    <div class="highlight-header" style="display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1rem;">
+                        <div>
+                            <h2 style="margin-bottom: 0.35rem;">PyVault &mdash; Python Programme Catalogue</h2>
+                            <p class="highlight-lead" style="margin-bottom: 0;">Browse, inspect, edit, and execute 23 Python scripts directly in the browser via WebAssembly (Pyodide).</p>
+                        </div>
+                        <a href="py-catalogue/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.4rem 0.75rem; font-size: 0.8rem; white-space: nowrap; flex-shrink: 0;">
+                            Open Fullscreen &nearr;
                         </a>
-                        <a href="contact.html" class="btn btn-secondary">Inquire About Platform Build</a>
                     </div>
 
-                    <div class="breakdown-grid">
-                        <div class="breakdown-card">
-                            <div class="breakdown-icon">⚙️</div>
-                            <h3>1. Software Development</h3>
-                            <ul class="breakdown-list">
-                                <li><strong>Modular UI Architecture:</strong> Built with semantic HTML5, fluid modern CSS3 (custom variables, CSS Grid, clamp scaling), and vanilla ES6+ JavaScript—achieving lightning-fast execution without heavy framework overhead.</li>
-                                <li><strong>Interactive Gallery Engine:</strong> Custom high-DPI lightbox with full keyboard accessibility (Escape, Arrow keys), backdrop-blur scrims, dynamic image scaling, and touch support.</li>
-                                <li><strong>High-Fidelity Asset Pipeline:</strong> Responsive <code>&lt;picture&gt;</code> rendering with WebP formats, progressive loading, and responsive srcsets to preserve color profiles and visual sharpness.</li>
-                                <li><strong>Client-Side Interactivity:</strong> Card tilt specular reflection, smooth scroll reveals, and sanitized asynchronous contact dispatch.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tag">HTML5 / Semantic DOM</span>
-                                <span class="tag">Modern CSS3 Grid</span>
-                                <span class="tag">Vanilla ES6+</span>
-                                <span class="tag accent">Responsive WebP</span>
-                            </div>
-                        </div>
-
-                        <div class="breakdown-card">
-                            <div class="breakdown-icon">🌐</div>
-                            <h3>2. Hosting &amp; Infrastructure</h3>
-                            <ul class="breakdown-list">
-                                <li><strong>Global Edge CDN Delivery:</strong> Distributed via high-speed edge CDN nodes with edge caching, bringing time-to-first-byte (TTFB) under 50ms worldwide.</li>
-                                <li><strong>Custom Domain &amp; SSL/TLS:</strong> Fully managed DNS routing for <code>trevalart.com</code> with automatic SSL/TLS certificate renewal, HSTS enforcement, and HTTP/2 protocol multiplexing.</li>
-                                <li><strong>Automated CI/CD Pipelines:</strong> Git-driven continuous integration and automated deployment hooks to validate code integrity and publish production releases seamlessly on commit.</li>
-                                <li><strong>High Availability &amp; DDoS Defense:</strong> Built on resilient cloud edge infrastructure ensuring 99.99% uptime and proactive edge rate mitigation.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tag">Edge CDN</span>
-                                <span class="tag">Automated SSL / TLS</span>
-                                <span class="tag">Git CI/CD Pipeline</span>
-                                <span class="tag accent">DNS Management</span>
-                            </div>
-                        </div>
-
-                        <div class="breakdown-card">
-                            <div class="breakdown-icon">🛡️</div>
-                            <h3>3. Maintenance &amp; Operations</h3>
-                            <ul class="breakdown-list">
-                                <li><strong>Lighthouse &amp; Core Web Vitals:</strong> Continuous performance tuning ensuring consistent 95+ scores across Performance, Accessibility, Best Practices, and SEO.</li>
-                                <li><strong>Search Engine Optimization (SEO):</strong> Structured JSON-LD schema (CreativeWork, VisualArtwork, Author), OpenGraph social metadata, XML sitemaps, and strict robots.txt configuration.</li>
-                                <li><strong>Cross-Browser &amp; Device Audits:</strong> Ongoing verification across iOS Safari, Android Chrome, Chromium, Firefox, and macOS Safari viewports to maintain layout fidelity.</li>
-                                <li><strong>Security &amp; Dependency Hygiene:</strong> Automated vulnerability audits, strict Content-Security headers, asset version hashing, and minimal surface area for bulletproof uptime.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tag">Core Web Vitals</span>
-                                <span class="tag">JSON-LD / SEO</span>
-                                <span class="tag">Security Headers</span>
-                                <span class="tag accent">Cross-Browser QA</span>
-                            </div>
-                        </div>
-                    </div>
+                    <iframe
+                        src="py-catalogue/index.html"
+                        title="PyVault — Python Programme Catalogue"
+                        loading="lazy"
+                        style="width: 100%; height: 680px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 12px; background: #0c1017;"
+                    ></iframe>
                 </div>
 
                 <h2 class="projects-subheading">More Engineering Projects</h2>
@@ -107,22 +54,18 @@
                 <ul class="project-grid">
                     <li class="project-card reveal-on-scroll">
                         <div class="project-header">
-                            <h3>Look What I Can Do!</h3>
-                            <p class="project-description">A multi-module collection of Python utilities and algorithm
-                                challenges demonstrating data manipulation, process automation, and practical scripting.
-                            </p>
+                            <h3>Trevalart.com &mdash; Art Showcase</h3>
+                            <p class="project-description">High-performance digital exhibition platform delivering geometric artwork, custom high-DPI lightboxes, and inquiry dispatch with Edge CDN &amp; CI/CD.</p>
                         </div>
                         <div class="tech-tags">
-                            <span class="tag">Python 3</span>
-                            <span class="tag">Automation</span>
-                            <span class="tag accent">Data Structures</span>
+                            <span class="tag">HTML5 / CSS3 Grid</span>
+                            <span class="tag">Vanilla ES6+</span>
+                            <span class="tag accent">Edge CDN</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Xmharris/Look_What_I_Can_Do" target="_blank"
-                                rel="noopener noreferrer" class="btn btn-primary">GitHub Repository &rarr;</a>
+                            <a href="https://trevalart.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Trevalart.com &rarr;</a>
                         </div>
                     </li>
-
                     <li class="project-card reveal-on-scroll">
                         <div class="project-header">
                             <h3>D&amp;D Python Game &amp; Learning Engine</h3>
