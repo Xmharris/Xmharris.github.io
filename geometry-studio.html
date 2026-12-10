@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive Studio by Xavier Harris: Sacred Geometry Generator (Phyllotaxis, Metatron's Cube, Isometric Matrix) and Multidimensional LLM English Language Map.">
+    <meta property="og:title" content="Interactive Studio &amp; LLM Language Map | Xavier Harris">
+    <meta property="og:description" content="Explore mathematical geometry generators and a 3D multidimensional map of how LLMs organize the English language.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="py-catalogue/favicon.svg">
+    <title>Interactive Studio | Xavier Harris</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <script src="js/geometry-studio.js" defer></script>
+    <script src="js/language-map.js" defer></script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="page">
+        <header class="site-header">
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="xavier-resume.html" target="_blank" rel="noopener noreferrer" class="btn-resume">Resume</a>
+                <a href="projects.html">Projects</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="geometry-studio.html" class="active">Studio</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <main id="main-content" class="main-content">
+            <section class="brand-hero reveal-on-scroll">
+                <h1>Interactive Studio</h1>
+                <p class="tagline">Explore real-time sacred geometry algorithms alongside a multidimensional 3D map of how Large Language Models organize the English language by meaning.</p>
+                <div class="project-actions">
+                    <a href="#geometry-studio" class="btn btn-primary">Geometry Generator</a>
+                    <a href="#language-map" class="btn btn-primary btn-gradient">LLM Language Map</a>
+                    <a href="gallery.html" class="btn btn-secondary">&larr; Back to Art Gallery</a>
+                </div>
+            </section>
+
+            <!-- Interactive Sacred Geometry & Algorithm Studio -->
+            <section class="studio-panel reveal-on-scroll" id="geometry-studio" aria-label="Sacred Geometry and Algorithm Studio">
+                <div class="studio-header">
+                    <div>
+                        <h2>Generator Workbench</h2>
+                        <p class="studio-subtitle">Select a geometric system below; only the parameters for the active shape are shown.</p>
+                    </div>
+                    <div class="studio-tabs" role="tablist" aria-label="Geometry Generator Mode">
+                        <button type="button" class="studio-tab active" data-geo-mode="phyllotaxis" role="tab" aria-selected="true">Phyllotaxis (φ)</button>
+                        <button type="button" class="studio-tab" data-geo-mode="metatron" role="tab" aria-selected="false">Metatron's Cube</button>
+                        <button type="button" class="studio-tab" data-geo-mode="isometric" role="tab" aria-selected="false">Isometric Matrix</button>
+                    </div>
+                </div>
+
+                <!-- Phyllotaxis Controls -->
+                <div class="studio-controls" id="geo-phyllo-controls">
+                    <div class="studio-control">
+                        <label for="geo-angle">Divergence Angle <output id="geo-angle-out">137.51°</output></label>
+                        <input id="geo-angle" type="range" min="130" max="145" step="0.05" value="137.508">
+                    </div>
+                    <div class="studio-control">
+                        <label for="geo-count">Nodes (n) <output id="geo-count-out">320</output></label>
+                        <input id="geo-count" type="range" min="60" max="700" step="10" value="320">
+                    </div>
+                    <div class="studio-control">
+                        <label for="geo-scale">Radial Scale <output id="geo-scale-out">8.5</output></label>
+                        <input id="geo-scale" type="range" min="4" max="14" step="0.5" value="8.5">
+                    </div>
+                    <div class="studio-control">
+                        <label for="geo-palette">Color Harmonic</label>
+                        <select id="geo-palette">
+                            <option value="cyber" selected>Cyan → Indigo → Violet</option>
+                            <option value="solar">Gold → Violet</option>
+                            <option value="mono">Slate Monochrome</option>
+                        </select>
+                    </div>
+                    <div class="studio-control">
+                        <label>Preset</label>
+                        <button type="button" id="geo-golden-btn" class="studio-btn primary">Snap to Golden Angle (137.508°)</button>
+                    </div>
+                </div>
+
+                <!-- Metatron Controls -->
+                <div class="studio-controls" id="geo-metatron-controls" hidden>
+                    <div class="studio-control">
+                        <label for="geo-meta-radius">Unit Radius <output id="geo-meta-radius-out">34px</output></label>
+                        <input id="geo-meta-radius" type="range" min="18" max="46" step="1" value="34">
+                    </div>
+                    <div class="studio-control">
+                        <label for="geo-meta-rot">Rotation <output id="geo-meta-rot-out">0°</output></label>
+                        <input id="geo-meta-rot" type="range" min="0" max="360" step="1" value="0">
+                    </div>
+                    <div class="studio-control">
+                        <label for="geo-meta-layer">Projection Layers</label>
+                        <select id="geo-meta-layer">
+                            <option value="full" selected>Full (13 Circles + 78 Chords)</option>
+                            <option value="lattice">Chord Lattice Only (K₁₃)</option>
+                            <option value="circles">Fruit of Life Circles Only</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Isometric Controls -->
+                <div class="studio-controls" id="geo-iso-controls" hidden>
+                    <div class="studio-control">
+                        <label for="geo-iso-grid">Grid Density <output id="geo-iso-grid-out">6×6</output></label>
+                        <input id="geo-iso-grid" type="range" min="3" max="10" step="1" value="6">
+                    </div>
+                    <div class="studio-control">
+                        <label for="geo-iso-amp">Wave Amplitude <output id="geo-iso-amp-out">22px</output></label>
+                        <input id="geo-iso-amp" type="range" min="0" max="42" step="2" value="22">
+                    </div>
+                    <div class="studio-control">
+                        <label for="geo-iso-phase">Wave Phase <output id="geo-iso-phase-out">45°</output></label>
+                        <input id="geo-iso-phase" type="range" min="0" max="360" step="5" value="45">
+                    </div>
+                </div>
+
+                <div class="studio-workspace">
+                    <div class="studio-canvas-stack">
+                        <div class="studio-canvas-wrap">
+                            <canvas id="geo-canvas" aria-label="Interactive sacred geometry canvas"></canvas>
+                        </div>
+                    </div>
+
+                    <aside class="studio-sidebar" aria-live="polite">
+                        <div class="studio-metrics">
+                            <div class="studio-metric">
+                                <span class="studio-metric-label" id="geo-m1-label">Divergence α</span>
+                                <span class="studio-metric-value" id="geo-m1-val">137.508°</span>
+                            </div>
+                            <div class="studio-metric">
+                                <span class="studio-metric-label" id="geo-m2-label">Golden Δ</span>
+                                <span class="studio-metric-value" id="geo-m2-val">0.000°</span>
+                            </div>
+                            <div class="studio-metric">
+                                <span class="studio-metric-label" id="geo-m3-label">Nodes (n)</span>
+                                <span class="studio-metric-value" id="geo-m3-val">320</span>
+                            </div>
+                            <div class="studio-metric">
+                                <span class="studio-metric-label" id="geo-m4-label">φ Constant</span>
+                                <span class="studio-metric-value" id="geo-m4-val">1.61803</span>
+                            </div>
+                        </div>
+                        <div class="studio-note" id="geo-formula-note"></div>
+                        <div class="studio-actions">
+                            <button type="button" id="geo-export-png" class="studio-btn primary">Export PNG</button>
+                            <button type="button" id="geo-export-svg" class="studio-btn">Export SVG</button>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- Multidimensional English Language Map (LLM Embedding Explorer) -->
+            <section class="studio-panel reveal-on-scroll" id="language-map" aria-label="Multidimensional English Language Map">
+                <div class="studio-header">
+                    <div>
+                        <h2>Multidimensional English Language Map (LLM Space)</h2>
+                        <p class="studio-subtitle">See how a Large Language Model maps English words into coordinates where similar meanings cluster together and relationships become directions in space.</p>
+                    </div>
+                    <div class="studio-tabs" role="tablist" aria-label="Language Map Mode">
+                        <button type="button" class="studio-tab active" data-lang-mode="explore" role="tab" aria-selected="true">3D Semantic Space</button>
+                        <button type="button" class="studio-tab" data-lang-mode="analogy" role="tab" aria-selected="false">Word Math (Analogies)</button>
+                    </div>
+                </div>
+
+                <!-- 3D Semantic Space Controls -->
+                <div class="studio-controls" id="lang-explore-controls">
+                    <div class="studio-control">
+                        <label for="lang-axis">Dimension Lens</label>
+                        <select id="lang-axis">
+                            <option value="balanced" selected>Balanced 6D → 3D View</option>
+                            <option value="meaning">Nature/Tech × Concrete/Abstract × Light</option>
+                            <option value="energy">Static/Action × Calm/Intense</option>
+                        </select>
+                    </div>
+                    <div class="studio-control">
+                        <label for="lang-cluster">Topic Cluster</label>
+                        <select id="lang-cluster">
+                            <option value="all" selected>All Topics (40 Words)</option>
+                            <option value="royalty">Royalty &amp; People</option>
+                            <option value="tech">Tech &amp; Code</option>
+                            <option value="nature">Nature &amp; Cosmos</option>
+                            <option value="emotion">Emotions &amp; Mind</option>
+                            <option value="places">Places &amp; Culture</option>
+                            <option value="art">Art &amp; Geometry</option>
+                        </select>
+                    </div>
+                    <div class="studio-control">
+                        <label for="lang-neighbors">Nearest Neighbors <output id="lang-neighbors-out">3</output></label>
+                        <input id="lang-neighbors" type="range" min="1" max="6" step="1" value="3">
+                    </div>
+                    <div class="studio-control">
+                        <label for="lang-yaw">3D Rotation <output id="lang-yaw-out">28°</output></label>
+                        <input id="lang-yaw" type="range" min="0" max="360" step="2" value="28">
+                    </div>
+                </div>
+
+                <!-- Word Math (Analogy) Controls -->
+                <div class="studio-controls" id="lang-analogy-controls" hidden>
+                    <div class="studio-control">
+                        <label for="lang-preset">Analogy Preset</label>
+                        <select id="lang-preset">
+                            <option value="royalty" selected>king − man + woman ≈ queen</option>
+                            <option value="capitals">paris − france + japan ≈ tokyo</option>
+                            <option value="craft">code − software + art ≈ geometry</option>
+                            <option value="cosmos">sun − day + night ≈ moon</option>
+                            <option value="emotion">happy − joy + sorrow ≈ sad</option>
+                        </select>
+                    </div>
+                    <div class="studio-control">
+                        <label for="lang-word-a">Start Word (A)</label>
+                        <select id="lang-word-a"></select>
+                    </div>
+                    <div class="studio-control">
+                        <label for="lang-word-b">Subtract (− B)</label>
+                        <select id="lang-word-b"></select>
+                    </div>
+                    <div class="studio-control">
+                        <label for="lang-word-c">Add (+ C)</label>
+                        <select id="lang-word-c"></select>
+                    </div>
+                </div>
+
+                <div class="studio-workspace">
+                    <div class="studio-canvas-stack">
+                        <div class="studio-canvas-wrap">
+                            <canvas id="lang-canvas" aria-label="Interactive 3D multidimensional English language map"></canvas>
+                        </div>
+                    </div>
+
+                    <aside class="studio-sidebar" aria-live="polite">
+                        <div id="lang-badge" class="studio-badge">Cluster: Royalty &amp; People</div>
+                        <div class="studio-metrics">
+                            <div class="studio-metric">
+                                <span class="studio-metric-label" id="lang-m1-label">Selected Word</span>
+                                <span class="studio-metric-value" id="lang-m1-val">king</span>
+                            </div>
+                            <div class="studio-metric">
+                                <span class="studio-metric-label" id="lang-m2-label">Nearest Neighbor</span>
+                                <span class="studio-metric-value" id="lang-m2-val">—</span>
+                            </div>
+                            <div class="studio-metric">
+                                <span class="studio-metric-label" id="lang-m3-label">Similarity</span>
+                                <span class="studio-metric-value" id="lang-m3-val">—</span>
+                            </div>
+                            <div class="studio-metric">
+                                <span class="studio-metric-label" id="lang-m4-label">Space</span>
+                                <span class="studio-metric-value" id="lang-m4-val">6D → 3D</span>
+                            </div>
+                        </div>
+                        <div class="studio-note" id="lang-note"></div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Built 2026, Xavier Harris. Built with modern HTML5, CSS3, JS and AI (Antigravity).</p>
+            <ul class="footer-links">
+                <li><a href="https://www.linkedin.com/in/xmharris" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://github.com/xmharris" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="mailto:source@x-sys.dev">Email</a></li>
+            </ul>
+        </footer>
+    </div>
+</body>
+
+</html>

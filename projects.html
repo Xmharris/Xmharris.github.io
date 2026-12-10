@@ -4,12 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Engineering projects by Xavier Harris: PyVault WebAssembly Python runner, Trevalart.com, and SafeCheckCrawler.">
+    <meta property="og:title" content="Engineering Projects | Xavier Harris">
+    <meta property="og:description" content="Run 30 Python scripts in WebAssembly and explore production web platforms and tooling.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="py-catalogue/favicon.svg">
     <title>Engineering Projects | Xavier Harris</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
 
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <div class="page">
         <header class="site-header">
             <nav class="nav">
@@ -18,25 +24,26 @@
                 <a href="xavier-resume.html" target="_blank" rel="noopener noreferrer" class="btn-resume">Resume</a>
                 <a href="projects.html" class="active">Projects</a>
                 <a href="gallery.html">Gallery</a>
+                <a href="geometry-studio.html">Studio</a>
                 <a href="contact.html">Contact</a>
             </nav>
         </header>
 
-        <main class="main-content">
+        <main id="main-content" class="main-content">
             <section class="brand-hero reveal-on-scroll">
                 <h1>Software Engineering &amp; Projects</h1>
-                <p class="tagline">Explore live production platforms, automated systems, algorithms, and practical software solutions built with a focus on code craftsmanship, ethical tooling, and responsive UI architecture.</p>
+                <p class="tagline">Explore live production platforms and 30 browser-executable Python scripts built with a focus on code craftsmanship and ethical tooling.</p>
             </section>
 
             <section id="projects" class="project-section reveal-on-scroll">
                 <!-- Interactive Python Programme Catalogue: PyVault -->
                 <div class="highlighted-project reveal-on-scroll" id="pyvault">
-                    <div class="highlight-header" style="display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1rem;">
+                    <div class="pyvault-header">
                         <div>
-                            <h2 style="margin-bottom: 0.35rem;">PyVault &mdash; Python Programme Catalogue</h2>
-                            <p class="highlight-lead" style="margin-bottom: 0;">Browse, inspect, edit, and execute 30 Python scripts directly in the browser via WebAssembly (Pyodide).</p>
+                            <h2 class="pyvault-title">PyVault &mdash; Python Programme Catalogue</h2>
+                            <p class="highlight-lead pyvault-lead">Browse, inspect, edit, and execute 30 Python scripts directly in the browser via WebAssembly (Pyodide).</p>
                         </div>
-                        <a href="py-catalogue/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.4rem 0.75rem; font-size: 0.8rem; white-space: nowrap; flex-shrink: 0;">
+                        <a href="py-catalogue/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary pyvault-fullscreen-btn">
                             Open Fullscreen &nearr;
                         </a>
                     </div>
@@ -45,7 +52,7 @@
                         src="py-catalogue/index.html"
                         title="PyVault — Python Programme Catalogue"
                         loading="lazy"
-                        style="width: 100%; height: 680px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 12px; background: #0c1017;"
+                        class="pyvault-frame"
                     ></iframe>
                 </div>
 

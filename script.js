@@ -40,7 +40,7 @@ function initGeometryCanvas() {
         height = rect.height;
         canvas.width = Math.floor(width * dpr);
         canvas.height = Math.floor(height * dpr);
-        ctx.scale(dpr, dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
 
     // Node & Sacred Geometry Network
