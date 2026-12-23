@@ -60,7 +60,12 @@ portfolioAi/
 ├── styles.css                     # Master design system
 ├── script.js                      # Interactive canvas and UI behavior
 ├── art/                           # Digital artwork and sacred geometry assets
-└── selfie/                        # Profile and personal media
+├── selfie/                        # Profile and personal media
+├── py-catalogue/                  # Built PyVault app (Python playground, /py-catalogue/)
+└── pyvault/                       # Source for the PyVault catalogue
+    ├── programs/                  # The 29 Python programs, grouped by category
+    ├── catalogue.json             # Titles, categories, descriptions and tags
+    └── build_catalogue.py         # Rebuilds the catalogue data from those files
 ```
 
 ---
@@ -82,13 +87,12 @@ No build step or package manager is required to run the portfolio.
 
 ### Option 1: Open Directly in Browser
 
-Navigate into the `portfolio-project` directory and open `portfolio.html` in your browser of choice:
+Open `index.html` from the repository root in your browser of choice:
 
 ```bash
-# Double-click portfolio.html or open via command line
-start portfolio-project/portfolio.html   # Windows
-# open portfolio-project/portfolio.html  # macOS
-```
+# Double-click index.html or open via command line
+start index.html   # Windows
+# open index.html  # macOS
 
 ### Option 2: Live Server / Local HTTP Server
 
@@ -99,7 +103,7 @@ Using Python's built-in HTTP server:
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/portfolio-project/portfolio.html` in your browser.
+Then visit `http://localhost:8000/` in your browser.
 
 ---
 
