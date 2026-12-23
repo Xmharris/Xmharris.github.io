@@ -1,0 +1,515 @@
+{
+  "version": 1,
+  "name": "PyVault Program Catalogue",
+  "categories": [
+    "Algorithms",
+    "Data Structures",
+    "Games",
+    "File Utilities",
+    "CLI & Mini-Apps"
+  ],
+  "programs": [
+    {
+      "id": "vibecode-binary_search-28",
+      "name": "Binary Search",
+      "filename": "binary_search.py",
+      "source": "programs/algorithms/binary_search.py",
+      "category": "Algorithms",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/01_algorithms/binary_search.py",
+      "description": "Binary Search (Iterative and Recursive Implementations) Requires a sorted array. Achieves O(log n) lookup.",
+      "runnableInBrowser": true,
+      "tags": [
+        "algorithms",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-bubble_sort-29",
+      "name": "Bubble Sort",
+      "filename": "bubble_sort.py",
+      "source": "programs/algorithms/bubble_sort.py",
+      "category": "Algorithms",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/01_algorithms/bubble_sort.py",
+      "description": "Bubble Sort Algorithm with Early-Exit Optimization Demonstrates adjacent pairwise swapping and in-place sorting.",
+      "runnableInBrowser": true,
+      "tags": [
+        "algorithms",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-insertion_sort-30",
+      "name": "Insertion Sort",
+      "filename": "insertion_sort.py",
+      "source": "programs/algorithms/insertion_sort.py",
+      "category": "Algorithms",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/01_algorithms/insertion_sort.py",
+      "description": "Insertion Sort Algorithm Builds a sorted array one element at a time via backward shifting.",
+      "runnableInBrowser": true,
+      "tags": [
+        "algorithms",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-merge_sort-31",
+      "name": "Merge Sort",
+      "filename": "merge_sort.py",
+      "source": "programs/algorithms/merge_sort.py",
+      "category": "Algorithms",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/01_algorithms/merge_sort.py",
+      "description": "Merge Sort Algorithm Recursive divide-and-conquer implementation with detailed merge tracing.",
+      "runnableInBrowser": true,
+      "tags": [
+        "algorithms",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": true
+    },
+    {
+      "id": "vibecode-quick_sort-32",
+      "name": "Quick Sort",
+      "filename": "quick_sort.py",
+      "source": "programs/algorithms/quick_sort.py",
+      "category": "Algorithms",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/01_algorithms/quick_sort.py",
+      "description": "Quick Sort Algorithm In-place partition implementation with Lomuto scheme.",
+      "runnableInBrowser": true,
+      "tags": [
+        "algorithms",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-selection_sort-33",
+      "name": "Selection Sort",
+      "filename": "selection_sort.py",
+      "source": "programs/algorithms/selection_sort.py",
+      "category": "Algorithms",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/01_algorithms/selection_sort.py",
+      "description": "Selection Sort Algorithm Finds the minimum element from the unsorted segment and moves it to the front.",
+      "runnableInBrowser": true,
+      "tags": [
+        "algorithms",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-binary_search_tree-34",
+      "name": "Binary Search Tree",
+      "filename": "binary_search_tree.py",
+      "source": "programs/data-structures/binary_search_tree.py",
+      "category": "Data Structures",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/02_data_structures/binary_search_tree.py",
+      "description": "Binary Search Tree (BST) Implementation Supports insertion, search, and In-Order, Pre-Order, and Post-Order traversals.",
+      "runnableInBrowser": true,
+      "tags": [
+        "data-structures",
+        "oop",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": true
+    },
+    {
+      "id": "vibecode-hash_map-35",
+      "name": "Hash Map",
+      "filename": "hash_map.py",
+      "source": "programs/data-structures/hash_map.py",
+      "category": "Data Structures",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/02_data_structures/hash_map.py",
+      "description": "Hash Map from Scratch with Chaining Collision Resolution Demonstrates hash codes, bucket indexing, and key-value pair chaining.",
+      "runnableInBrowser": true,
+      "tags": [
+        "data-structures",
+        "oop",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": true
+    },
+    {
+      "id": "vibecode-queue-36",
+      "name": "Queue",
+      "filename": "queue.py",
+      "source": "programs/data-structures/queue.py",
+      "category": "Data Structures",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/02_data_structures/queue.py",
+      "description": "Queue Data Structure (FIFO) & Job Processing Simulator Utilizes collections.deque for true O(1) double-ended operations.",
+      "runnableInBrowser": true,
+      "tags": [
+        "data-structures",
+        "oop",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-singly_linked_list-37",
+      "name": "Singly Linked List",
+      "filename": "singly_linked_list.py",
+      "source": "programs/data-structures/singly_linked_list.py",
+      "category": "Data Structures",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/02_data_structures/singly_linked_list.py",
+      "description": "Singly Linked List Implementation & Floyd's Cycle Detection Node-based dynamic data structure demonstrating pointer manipulation.",
+      "runnableInBrowser": true,
+      "tags": [
+        "data-structures",
+        "oop",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-stack-38",
+      "name": "Stack",
+      "filename": "stack.py",
+      "source": "programs/data-structures/stack.py",
+      "category": "Data Structures",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/02_data_structures/stack.py",
+      "description": "Stack Data Structure (LIFO) & Bracket Matching Application Demonstrates custom Stack implementation with type hints and error handling.",
+      "runnableInBrowser": true,
+      "tags": [
+        "data-structures",
+        "oop",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-hangman-39",
+      "name": "Hangman",
+      "filename": "hangman.py",
+      "source": "programs/games/hangman.py",
+      "category": "Games",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/03_games/hangman.py",
+      "description": "Classic Hangman Game with ASCII Gallows Art Demonstrates sets, string masks, and multi-line character art rendering.",
+      "runnableInBrowser": true,
+      "tags": [
+        "games",
+        "interactive",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-number_guessing_game-40",
+      "name": "Number Guessing Game",
+      "filename": "number_guessing_game.py",
+      "source": "programs/games/number_guessing_game.py",
+      "category": "Games",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/03_games/number_guessing_game.py",
+      "description": "Number Guessing Game with Binary Search Strategy Hints Demonstrates interactive console loops, input handling, and math heuristics.",
+      "runnableInBrowser": true,
+      "tags": [
+        "games",
+        "interactive",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-rock_paper_scissors-41",
+      "name": "Rock Paper Scissors",
+      "filename": "rock_paper_scissors.py",
+      "source": "programs/games/rock_paper_scissors.py",
+      "category": "Games",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/03_games/rock_paper_scissors.py",
+      "description": "Rock Paper Scissors Lizard Spock Demonstrates clean rule graphs, win-matrix lookups, and computer tracking.",
+      "runnableInBrowser": true,
+      "tags": [
+        "games",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-text_adventure_rpg-42",
+      "name": "Text Adventure Rpg",
+      "filename": "text_adventure_rpg.py",
+      "source": "programs/games/text_adventure_rpg.py",
+      "category": "Games",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/03_games/text_adventure_rpg.py",
+      "description": "The Dungeon of Recursion - Text-Based RPG Demonstrates OOP class hierarchies, graph-based room navigation, and combat mechanics.",
+      "runnableInBrowser": true,
+      "tags": [
+        "games",
+        "oop",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-access_log_analyzer-44",
+      "name": "Access Log Analyzer",
+      "filename": "access_log_analyzer.py",
+      "source": "programs/file-utilities/access_log_analyzer.py",
+      "category": "File Utilities",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/04_file_utilities/access_log_analyzer.py",
+      "description": "Web Server Access Log Analyzer (Combined Log Format) Extracts IPs, response codes, bandwidth, and identifies suspicious 4xx/5xx patterns.",
+      "runnableInBrowser": true,
+      "tags": [
+        "file-utilities",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": true
+    },
+    {
+      "id": "vibecode-batch_file_renamer-45",
+      "name": "Batch File Renamer",
+      "filename": "batch_file_renamer.py",
+      "source": "programs/file-utilities/batch_file_renamer.py",
+      "category": "File Utilities",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/04_file_utilities/batch_file_renamer.py",
+      "description": "Batch File Renamer with Regular Expressions & Dry-Run Preview Safely renames collections of files using patterns, sequence numbers, and dates.",
+      "runnableInBrowser": true,
+      "tags": [
+        "file-utilities",
+        "oop",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-csv_to_json_pipeline-46",
+      "name": "Csv To Json Pipeline",
+      "filename": "csv_to_json_pipeline.py",
+      "source": "programs/file-utilities/csv_to_json_pipeline.py",
+      "category": "File Utilities",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/04_file_utilities/csv_to_json_pipeline.py",
+      "description": "CSV to JSON ETL Pipeline with Automatic Type Inference Cleans rows, converts types, and outputs structured, validated JSON.",
+      "runnableInBrowser": true,
+      "tags": [
+        "file-utilities",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-directory_tree_visualizer-47",
+      "name": "Directory Tree Visualizer",
+      "filename": "directory_tree_visualizer.py",
+      "source": "programs/file-utilities/directory_tree_visualizer.py",
+      "category": "File Utilities",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/04_file_utilities/directory_tree_visualizer.py",
+      "description": "Directory Tree Visualizer (ASCII Tree Generator) Traverses nested folder trees and prints formatted branch diagrams.",
+      "runnableInBrowser": true,
+      "tags": [
+        "file-utilities",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vibecode-duplicate_file_finder-48",
+      "name": "Duplicate File Finder",
+      "filename": "duplicate_file_finder.py",
+      "source": "programs/file-utilities/duplicate_file_finder.py",
+      "category": "File Utilities",
+      "repo": "Vibecode",
+      "relativePath": "Vibecode/04_file_utilities/duplicate_file_finder.py",
+      "description": "Duplicate File Finder using Chunked SHA-256 Hashes Finds identical files efficiently via two-tiered size and hash grouping.",
+      "runnableInBrowser": true,
+      "tags": [
+        "file-utilities",
+        "stdlib",
+        "vibecode"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-calculator",
+      "name": "Calculator",
+      "filename": "calculator.py",
+      "source": "programs/cli-mini-apps/calculator.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/calculator.py",
+      "description": "Interactive arithmetic calculator supporting +, -, *, /, //, and %.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-number_sorter",
+      "name": "Number Sorter",
+      "filename": "number_sorter.py",
+      "source": "programs/cli-mini-apps/number_sorter.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/number_sorter.py",
+      "description": "Parses space-separated integers and outputs them sorted.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-password_system",
+      "name": "Password System",
+      "filename": "password_system.py",
+      "source": "programs/cli-mini-apps/password_system.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/password_system.py",
+      "description": "Generates or accepts a password, hashes it with SHA-256, and verifies login.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-reverse_word",
+      "name": "Reverse Word",
+      "filename": "reverse_word.py",
+      "source": "programs/cli-mini-apps/reverse_word.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/reverse_word.py",
+      "description": "Reverses any user-entered word using Python string slicing.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-task_list",
+      "name": "Task List",
+      "filename": "task_list.py",
+      "source": "programs/cli-mini-apps/task_list.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/task_list.py",
+      "description": "Interactive CLI to-do manager to add, complete, and view tasks.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-tip_calculator",
+      "name": "Tip Calculator",
+      "filename": "tip_calculator.py",
+      "source": "programs/cli-mini-apps/tip_calculator.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/tip_calculator.py",
+      "description": "Calculates meal subtotal, tax, discount, tip, and final total.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-unique_word_sorter",
+      "name": "Unique Word Sorter",
+      "filename": "unique_word_sorter.py",
+      "source": "programs/cli-mini-apps/unique_word_sorter.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/unique_word_sorter.py",
+      "description": "Extracts and alphabetically sorts unique words from a sentence.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-word_repeater",
+      "name": "Word Repeater",
+      "filename": "word_repeater.py",
+      "source": "programs/cli-mini-apps/word_repeater.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/word_repeater.py",
+      "description": "Repeats a word N times with a formatted separator.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lwicd-year_check",
+      "name": "Year Check",
+      "filename": "year_check.py",
+      "source": "programs/cli-mini-apps/year_check.py",
+      "category": "CLI & Mini-Apps",
+      "repo": "Look_What_I_Can_Do",
+      "relativePath": "Python_projrcts/Look_What_I_Can_Do/programs/year_check.py",
+      "description": "Reads user age and calculates age next year with input validation.",
+      "runnableInBrowser": true,
+      "tags": [
+        "cli-mini-apps",
+        "interactive",
+        "look-what-i-can-do"
+      ],
+      "featured": false
+    }
+  ]
+}

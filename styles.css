@@ -3,8 +3,10 @@
    ========================================================================== */
 :root {
   /* Typography */
-  --font-main: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, 'Noto Sans Symbols', sans-serif;
+  --font-display: 'Sora', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Symbols', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, 'Noto Sans Symbols', monospace;
+  color-scheme: dark;
 
   /* Color Palette: Cybernetic & Space Slate */
   --color-bg-base: #0a0e17;
@@ -57,6 +59,22 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.5);
+  color: #ffffff;
 }
 
 body {
@@ -271,8 +289,56 @@ h2 {
 }
 
 .project-card.featured {
+  grid-column: 1 / -1;
   border-color: rgba(6, 182, 212, 0.45);
   box-shadow: 0 0 25px rgba(6, 182, 212, 0.2);
+  background:
+    radial-gradient(circle at top right, rgba(6, 182, 212, 0.14), transparent 55%),
+    var(--color-surface-card);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "header actions"
+    "tags actions";
+  column-gap: 36px;
+  row-gap: 18px;
+  align-items: center;
+  padding: 32px 36px;
+}
+
+.project-card.featured .project-header {
+  grid-area: header;
+}
+
+.project-card.featured .tech-tags {
+  grid-area: tags;
+}
+
+.project-card.featured .project-actions {
+  grid-area: actions;
+  flex-direction: column;
+  align-items: stretch;
+  margin-top: 0;
+}
+
+.project-card.featured .project-description {
+  max-width: 62ch;
+}
+
+@media (max-width: 760px) {
+  .project-card.featured {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "tags"
+      "actions";
+    align-items: start;
+    padding: 24px 20px;
+  }
+
+  .project-card.featured .project-actions {
+    flex-direction: row;
+  }
 }
 
 .project-card:hover::before {
@@ -322,13 +388,41 @@ h2 {
 }
 
 .tag.tag-featured {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-weight: 700;
+}
+
+.tag-star {
+  width: 0.9em;
+  height: 0.9em;
+  fill: currentColor;
+  flex-shrink: 0;
 }
 
 .project-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
   margin-top: auto;
+}
+
+@media (min-width: 641px) and (max-width: 1107px) {
+  .project-grid > .project-card:last-child:nth-child(odd),
+  .project-grid > .project-card.featured ~ .project-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .project-grid > .project-card:last-child:nth-child(odd) .project-description,
+  .project-grid > .project-card.featured ~ .project-card:last-child .project-description {
+    max-width: 68ch;
+  }
+}
+
+.brand-hero .project-actions {
+  justify-content: center;
+  max-width: 100%;
 }
 
 .btn {
@@ -343,6 +437,7 @@ h2 {
   border-radius: var(--radius-sm);
   transition: all var(--transition-fast);
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .btn-primary {
@@ -483,6 +578,12 @@ h2 {
 
 .profile-card .tagline {
   font-size: 0.95rem;
+}
+
+.profile-card .tag:first-of-type {
+  border-radius: 10px;
+  padding: 5px 12px;
+  line-height: 1.45;
 }
 
 .profile-card .btn {
@@ -722,12 +823,36 @@ form#contact-form button[type="submit"]:hover {
   color: var(--accent-cyan);
   text-decoration: none;
   font-weight: 600;
+  white-space: nowrap;
   transition: color var(--transition-fast);
 }
 
 .direct-email a:hover {
   color: #67e8f9;
   text-decoration: underline;
+}
+
+.messages-box:has(#messages-list:empty) {
+  display: none;
+}
+
+.bio-card h2,
+.studio-header h2,
+.pyvault-header h2,
+.messages-box h2 {
+  text-align: left;
+}
+
+.messages-box h2 {
+  font-size: 1.25rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
 }
 
 /* ==========================================================================
@@ -855,6 +980,10 @@ form#contact-form button[type="submit"]:hover {
     transform: none !important;
     transition: none !important;
   }
+
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 /* ==========================================================================
@@ -965,7 +1094,9 @@ dialog.lightbox-modal::backdrop {
   height: 44px;
   border-radius: 50%;
   cursor: pointer;
-  font-size: 1.5rem;
+  font-family: var(--font-main);
+  font-size: 1.25rem;
+  line-height: 1;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1543,8 +1674,8 @@ dialog.lightbox-modal::backdrop {
   color: var(--text-primary);
   border: 1px solid var(--border-glass);
   border-radius: var(--radius-sm);
-  padding: 7px 10px;
-  font-size: 0.85rem;
+  padding: 7px 8px;
+  font-size: 0.82rem;
 }
 
 .studio-actions {
@@ -1711,5 +1842,40 @@ dialog.lightbox-modal::backdrop {
 
   .pyvault-frame {
     height: 540px;
+  }
+
+  .brand-hero {
+    padding: 36px 18px;
+  }
+
+  .brand-hero .project-actions .btn {
+    font-size: 0.86rem;
+    padding: 9px 14px;
+  }
+
+  .site-header {
+    top: 8px;
+    padding: 8px 10px;
+  }
+
+  .nav {
+    gap: 4px 6px;
+  }
+
+  .nav a {
+    padding: 7px 12px;
+    font-size: 0.86rem;
+  }
+
+  .project-card,
+  .bio-card,
+  form#contact-form {
+    padding: 24px 20px;
+  }
+
+  .site-footer {
+    padding: 18px 20px;
+    justify-content: center;
+    text-align: center;
   }
 }
